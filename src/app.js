@@ -1,4 +1,4 @@
-import { lessons, glossary } from './data/chapters/chapters.js';
+import { lessons, glossary } from './data/chapters/chapters.js?v=2';
 
 const KEY = 'medbook_miendich_v1';
 const ranks = [
