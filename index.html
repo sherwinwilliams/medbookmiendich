@@ -15,12 +15,21 @@
   <div class="boot" id="boot" aria-hidden="true">
     <div class="binary" id="binary"></div>
     <div class="boot-center">
-      <svg class="eye-mark" viewBox="0 0 120 120" role="img" aria-label="Biểu tượng MedBook">
-        <path d="M60 9 108 97H12L60 9Z" fill="none" stroke="currentColor" stroke-width="1.5" />
-        <circle cx="60" cy="62" r="24" fill="none" stroke="currentColor" opacity=".55" />
-        <circle cx="60" cy="62" r="15" fill="none" stroke="currentColor" />
-        <circle cx="60" cy="62" r="5" fill="#fb7185" />
-        <path d="M22 96h76" stroke="currentColor" opacity=".45" />
+      <svg class="eye-mark" viewBox="0 0 200 200" role="img" aria-label="Biểu tượng tam giác và con mắt MedBook">
+        <g class="eye-rays" fill="none" stroke="currentColor" opacity=".28">
+          <path d="M100 8v17M100 175v17M8 100h17M175 100h17M35 35l12 12M153 153l12 12M165 35l-12 12M47 153l-12 12"/>
+          <circle cx="100" cy="100" r="88" stroke-dasharray="1 8"/>
+        </g>
+        <g class="eye-triangle">
+          <path d="M100 22 177 158H23Z" fill="rgba(255,190,197,.025)" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M100 36 164 149H36Z" fill="none" stroke="currentColor" stroke-width=".7" opacity=".42"/>
+          <circle cx="100" cy="101" r="39" fill="none" stroke="currentColor" opacity=".32"/>
+        </g>
+        <path class="eye-lid" d="M63 101Q100 63 137 101Q100 139 63 101Z" fill="rgba(255,190,197,.04)" stroke="currentColor" stroke-width="1.5"/>
+        <circle class="eye-iris" cx="100" cy="101" r="19" fill="none" stroke="currentColor" stroke-width="1.2"/>
+        <circle cx="100" cy="101" r="9" fill="currentColor" opacity=".72"/>
+        <circle cx="103" cy="98" r="2.4" fill="#fff0ec"/>
+        <path d="M49 154h102" stroke="currentColor" opacity=".24"/>
       </svg>
       <div class="eyebrow">MEDBOOK · HỌC Y CÙNG SHERWIN</div>
       <div class="boot-status" id="bootStatus">ĐANG KHỞI TẠO HỆ THỐNG...</div>
