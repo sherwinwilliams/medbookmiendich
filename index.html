@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#19080d" />
+  <meta name="description" content="MedBook — ghi chú và ôn tập môn Miễn dịch học." />
+  <title>MedBook — Miễn dịch học | Học Y cùng Sherwin</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap&subset=vietnamese" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <div class="boot" id="boot" aria-hidden="true">
+    <div class="binary" id="binary"></div>
+    <div class="boot-center">
+      <svg class="eye-mark" viewBox="0 0 120 120" role="img" aria-label="Biểu tượng MedBook">
+        <path d="M60 9 108 97H12L60 9Z" fill="none" stroke="currentColor" stroke-width="1.5" />
+        <circle cx="60" cy="62" r="24" fill="none" stroke="currentColor" opacity=".55" />
+        <circle cx="60" cy="62" r="15" fill="none" stroke="currentColor" />
+        <circle cx="60" cy="62" r="5" fill="#fb7185" />
+        <path d="M22 96h76" stroke="currentColor" opacity=".45" />
+      </svg>
+      <div class="eyebrow">MEDBOOK · HỌC Y CÙNG SHERWIN</div>
+      <div class="boot-status" id="bootStatus">ĐANG KHỞI TẠO HỆ THỐNG...</div>
+      <div class="boot-meter"><span></span></div>
+      <button class="boot-skip" id="skipBoot" type="button">Bỏ qua</button>
+    </div>
+  </div>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a href="#home" class="brand" aria-label="MedBook trang chủ"><span class="brand-symbol">M<span>+</span></span><span><b>MedBook</b><small>Học Y cùng Sherwin</small></span></a>
+      <div class="side-label">MÔN ĐANG HỌC</div>
+      <div class="subject-pill"><span class="live-dot"></span><span><b>MIỄN DỊCH HỌC</b><small>MIỄN DỊCH · MD</small></span><span class="pill-index">10</span></div>
+      <nav class="side-nav" aria-label="Điều hướng">
+        <a href="#home" class="nav-item active" data-view="home"><span class="nav-icon">⌂</span>Tổng quan</a>
+        <button class="nav-item" id="chaptersNav"><span class="nav-icon">▤</span>Chương & bài <span class="nav-count">10</span></button>
+        <button class="nav-item" id="starredNav"><span class="nav-icon">☆</span>Đã đánh dấu <span class="nav-count" id="starCount">0</span></button>
+        <button class="nav-item" id="glossaryNav"><span class="nav-icon">Aa</span>Từ viết tắt</button>
+      </nav>
+      <div class="side-progress">
+        <div class="side-label">TIẾN ĐỘ HỌC</div><div class="side-progress-head"><b id="sidePct">0%</b><span id="sideDone">0 / 10 bài</span></div>
+        <div class="progress-line"><span id="sideProgress"></span></div>
+      </div>
+      <div class="sidebar-bottom"><span class="status-ring"></span><div><b>THƯ VIỆN ĐÃ ĐỒNG BỘ</b><small>GIÁO TRÌNH · PNT</small></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuBtn" aria-label="Mở menu">☰</button>
+        <div class="crumb"><span>HỌC PHẦN</span><i>/</i><b id="topCrumb">MIỄN DỊCH HỌC</b></div>
+        <div class="top-actions">
+          <div class="study-clock"><span class="clock-orb"></span><span class="clock-copy"><small>THỜI GIAN HỌC</small><b id="timerText">00:00</b></span><div class="clock-track"><span id="timerProgress"></span></div></div>
+          <button class="icon-button" id="searchOpen" title="Tìm kiếm (Ctrl+K)" aria-label="Tìm kiếm">⌕</button>
+          <button class="icon-button" id="focusBtn" title="Đọc tập trung" aria-label="Đọc tập trung">⛶</button>
+        </div>
+      </header>
+      <div class="content" id="content">
+        <section class="view" id="homeView">
+          <div class="hero">
+            <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-mark"></span> HỒ SƠ HỌC TẬP <span class="eyebrow-line"></span> MD-01</div><h1>MIỄN DỊCH<br /><em>HỌC</em></h1><p class="hero-lead">Giải mã lý thuyết.<br />Làm chủ lâm sàng.</p><div class="hero-meta"><span>GIÁO TRÌNH PNT</span><span>10 BÀI HỌC</span><span>135 TRANG SCAN</span></div></div>
+            <div class="hero-art" aria-hidden="true"><div class="art-grid"></div><div class="art-ring ring-a"></div><div class="art-ring ring-b"></div><div class="art-core"><span>MD</span><i></i></div><span class="art-tag tag-top">IMMUNE SYSTEM / 01</span><span class="art-tag tag-bottom">ANTIGEN → RESPONSE</span><div class="art-cross">+</div><div class="art-line"></div></div>
+            <div class="resume-card" id="resumeCard"><div class="resume-kicker"><span class="live-dot"></span> HỌC GẦN ĐÂY</div><div class="resume-title" id="resumeTitle">Kháng nguyên</div><div class="resume-sub" id="resumeSub">Bài 1 · Bắt đầu hành trình</div><button class="text-link" id="resumeBtn">Tiếp tục học <span>↗</span></button><div class="resume-rail"><span id="resumeRail"></span></div></div>
+          </div>
+          <section class="stats-grid" aria-label="Tiến độ học tập">
+            <article class="stat-card"><div class="stat-top"><span>TIẾN ĐỘ HOÀN THÀNH</span><span class="stat-icon">◴</span></div><div class="stat-value"><b id="completionValue">0</b><small>%</small></div><div class="stat-foot"><span class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span id="completionNote">Chưa hoàn thành bài nào</span></div></article>
+            <article class="stat-card exp-stat"><div class="stat-top"><span>TỔNG KINH NGHIỆM</span><span class="stat-icon">✳</span></div><div class="stat-value"><b id="expValue">0</b><small>EXP</small></div><div class="stat-foot"><span class="stat-rank" id="rankMini">Tập Sự</span><span id="nextRankNote">Mỗi bài học · +500 EXP</span></div></article>
+            <article class="stat-card"><div class="stat-top"><span>MỤC CẦN RÀ SOÁT</span><span class="stat-icon">⌁</span></div><div class="stat-value"><b id="reviewValue">0</b><small>MỤC</small></div><div class="stat-foot"><span class="review-indicator"></span><span>Các bài bạn muốn xem lại</span></div></article>
+          </section>
+          <section class="journey panel">
+            <div class="journey-heading"><div><div class="section-kicker">HÀNH TRÌNH TRI THỨC <span></span></div><h2 id="rankTitle">Tầng I <i>·</i> Tập Sự</h2><p id="rankHint">Bắt đầu từ nền tảng miễn dịch học.</p></div><div class="xp-total"><small>TỔNG EXP</small><b id="journeyXp">000</b></div></div>
+            <div class="xp-road"><div class="road-fill" id="roadFill"></div><span class="road-node n0"><i></i><small>0</small></span><span class="road-node n1"><i></i><small>5.000 · TINH ANH</small></span><span class="road-node n2"><i></i><small>8.000 · ĐỈNH CAO</small></span><span class="road-node n3"><i></i><small>12.000 · HUYỀN THOẠI</small></span></div>
+            <div class="tier-row" id="tierRow"></div>
+            <div class="rank-row" id="rankRow"></div>
+            <button class="show-ranks" id="showRanks">Xem các cấp bậc <span>＋</span></button>
+          </section>
+          <section class="lessons-section" id="lessonsSection"><div class="section-head"><div><div class="section-kicker">GIÁO TRÌNH / 10 BÀI</div><h2>Chương trình học</h2></div><div class="section-tools"><button class="filter-button" id="filterBtn">Tất cả bài <span>⌄</span></button><span class="section-number">01 — 10</span></div></div><div class="lesson-grid" id="lessonGrid"></div></section>
+          <footer class="source-note"><span class="source-mark">i</span><p><b>Phạm vi tài liệu</b> · Tên bài và chủ đề bám theo mục lục, tiêu đề trang và nội dung đọc được trong bản scan giáo trình PNT. Ghi chú là phần tóm lược học tập, không thay thế giáo trình; bản PDF scan chưa có lớp văn bản nên một số đề mục chi tiết cần đối chiếu lại bản gốc.</p></footer>
+        </section>
+        <section class="view hidden" id="readerView"></section>
+      </div>
+    </main>
+  </div>
+  <div class="modal-backdrop hidden" id="searchModal"><div class="search-modal"><div class="search-input-wrap"><span>⌕</span><input id="searchInput" placeholder="Tìm bài học, chủ đề, từ viết tắt..." autocomplete="off" /><kbd>ESC</kbd></div><div class="search-results" id="searchResults"></div><div class="search-foot">DÙNG ↑ ↓ ĐỂ ĐIỀU HƯỚNG <span>ENTER ĐỂ MỞ</span></div></div></div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="rank-modal hidden" id="rankModal"><div class="rank-dialog"><div class="rank-sigil">✳</div><div class="eyebrow">HÀNH TRÌNH TIẾP TỤC</div><h2 id="rankModalTitle">Lên bậc mới</h2><p id="rankModalText">Kiến thức mới đã được mở khóa.</p><button class="primary-button" id="rankClose">Tiếp tục hành trình <span>↗</span></button></div></div>
+  <aside class="glossary-drawer" id="glossaryDrawer"><div class="drawer-head"><div><div class="section-kicker">TỪ VIẾT TẮT</div><h2>Glossary</h2></div><button class="icon-button" id="closeGlossary" aria-label="Đóng">×</button></div><input class="glossary-search" id="glossarySearch" placeholder="Lọc từ viết tắt..." /><div id="glossaryList"></div></aside>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
+
